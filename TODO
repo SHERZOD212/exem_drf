@@ -1,0 +1,31 @@
+
+|___________________________________________________________________________________________________|
+|    2xx |    Успешные ответы       |   Success                     | Muvaffaqiyatli                |
+|    Код |    Описание              |   English                     | O'zbekcha                     |
+|    200 |    ОК (Успешно)          |   OK                          | OK (Muvaffaqiyatli)           |
+|    201 |    Создано               |   Created                     | Yaratildi                     |
+|    204 |    Нет содержимого       |   No Content                  | Tarkib mavjud emas            |
+|___________________________________________________________________________________________________|
+|    3xx |    Перенаправление       |   Redirection                 | Yo'naltirish                  |
+|    Код |    Описание              |   English                     | O'zbekcha                     |
+|    301 |    Перемещено навсегда   |   Moved Permanently           | Doimiy ko'chirildi            |
+|    302 |    Найдено (временно)    |   Found (Moved Temporarily)   | Topildi (Vaqtincha)           |
+|    304 |    Не изменялось         |   Not Modified                | O'zgartirilmadi               |
+|___________________________________________________________________________________________________|
+|    4xx |    Ошибки клиента        |   Client Errors           | Mijoz xatolari                    |
+|    Код |    Описание              |   English                 | O'zbekcha                         |
+|    400 |    Неверный запрос       |   Bad Request             | Xato so'rov                       |
+|    401 |    Не авторизован        |   Unauthorized            | Avtorizatsiyadan o'tilmagan       |
+|    403 |    Запрещено             |   Forbidden               | Taqiqlangan                       |
+|    404 |    Не найдено            |   Not Found               | Topilmadi                         |
+|    405 |    Метод не разрешён     |   Method Not Allowed      | Usulga ruxsat berilmagan          |
+|    408 |    Время запроса истекло |   Request Timeout         | So'rov vaqti tugadi               |
+|    429 |    Слишком много запросов|   Too Many Requests       | So'rovlar soni juda ko'p          |
+|___________________________________________________________________________________________________|
+|    5xx |    Ошибки сервера        |   Server Errors           | Server xatolari                   |
+|    Код |    Описание              |   English                 | O'zbekcha                         |
+|    500 |    Внутренняя ошибка сервера | Internal Server Error | Serverning ichki xatosi           |
+|    502 |    Неверный шлюз         |   Bad Gateway             | Xato shlyuz                       |
+|    503 |    Сервис недоступен     |   Service Unavailable     | Xizmat mavjud emas                |
+|    504 |    Шлюз не отвечает      |   Gateway Timeout         | Shlyuz javob bermadi              |
+|___________________________________________________________________________________________________|
